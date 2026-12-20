@@ -52,6 +52,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Data Management
 
