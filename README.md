@@ -52,6 +52,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Apache-2.0 adapters that connect AI frameworks and gateways to NeoMundi runtime measurements and document which inputs each connector captures.
 
 ## Data Management
 
