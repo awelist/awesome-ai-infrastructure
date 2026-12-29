@@ -57,6 +57,7 @@
 - [Feast](https://feast.dev/) - An open-source feature store for managing and serving machine learning features.
 - [Great Expectations](https://greatexpectations.io/) - A tool for data validation and testing in machine learning workflows.
 - [LakeFS](https://lakefs.io/) - An open-source data versioning platform for managing data lakes.
+- [WebDataEval](https://webdataeval.com/) - Free, open-source cost calculator and MIT benchmark suite comparing 11 AI web scraping and RAG APIs across 1x-75x hidden credit multipliers ([GitHub](https://github.com/webdataeval/webdataeval-bench) | [HuggingFace Dataset](https://huggingface.co/datasets/webdataeval/web-scraping-api-pricing-index-2026)).
 
 ## Optimization Tools
 
