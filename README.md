@@ -48,6 +48,7 @@
 - [Airflow](https://airflow.apache.org/) - A platform for orchestrating complex workflows, commonly used in machine learning pipelines.
 - [Metaflow](https://metaflow.org/) - A human-centric framework for building and managing real-life data science projects, developed by Netflix.
 - [Agent Barn](https://agentbarn.dev) - Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) workspace for coordinating local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI) alongside human teammates in shared channels without cloud sandboxes or token markups.
 - [ztxexp](https://github.com/ztxtech/ztxexp) - A Python library and CLI for running experiment grids, resuming only unfinished configurations, and comparing results locally or through MLflow and Weights & Biases.
 
 ## Data Management
