@@ -79,6 +79,7 @@
 - [AWS SageMaker](https://aws.amazon.com/sagemaker/) — A comprehensive platform for building, training, and deploying machine learning models on AWS.
 - [Azure Machine Learning](https://azure.microsoft.com/en-us/services/machine-learning/) — A cloud-based platform for training, deploying, and managing machine learning models.
 - [EverXCloud](https://everxcloud.ai) — A US GPU cloud and marketplace renting B300, H200, RTX PRO 6000 and RTX 4090/5090 GPUs billed per second, with a public price feed.
+- [FastGPU](https://fastgpu.co) — Live cloud GPU price index, egress/SLA hidden-cost tracker, and open-source Q1 hyperscaler-to-GPU-cloud migration TCO planner across 65+ providers (CC BY 4.0 dataset & MCP server).
 - [Google AI Platform](https://cloud.google.com/ai-platform) — Google Cloud’s integrated environment for AI development and deployment.
 - [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio) — A suite of tools for data science, machine learning, and AI model development.
 - [KubeStellar Console](https://github.com/kubestellar/console) — A CNCF Sandbox multi-cluster Kubernetes management dashboard for deploying and observing workloads across edge and cloud infrastructure.
